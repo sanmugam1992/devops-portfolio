@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — DevOps Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light">
+  <a class="back" href="index.html">← Back</a>
+  <main class="main narrow">
+    <section id="proj1" class="card">
+      <h2>Multi-Cloud Kubernetes Infra</h2>
+      <p><strong>Overview:</strong> Provisioned AWS EKS and GCP GKE clusters using Terraform. Implemented centralized logging, SIEM integration, and network policies to secure inter-pod traffic.</p>
+      <h3>Tech</h3>
+      <ul><li>Terraform</li><li>EKS / GKE</li><li>Helm</li><li>Prometheus, Grafana</li></ul>
+      <h3>Highlights</h3>
+      <ul>
+        <li>Reusable Terraform modules</li>
+        <li>CI/CD integration for infra changes</li>
+        <li>Automated backups and observability</li>
+      </ul>
+    </section>
+
+    <section id="proj2" class="card">
+      <h2>Secure CI/CD Pipeline</h2>
+      <p><strong>Overview:</strong> Jenkins pipelines with SAST, DAST, container scanning and automated rollbacks. Integrated SonarQube, OWASP ZAP, Trivy, and SBOM generation.</p>
+      <h3>Tech</h3>
+      <ul><li>Jenkins</li><li>SonarQube</li><li>OWASP ZAP</li><li>Trivy</li></ul>
+      <h3>Highlights</h3>
+      <ul>
+        <li>Automated security gating</li>
+        <li>Immutable infrastructure deployments</li>
+        <li>Policy-based approvals</li>
+      </ul>
+    </section>
+
+    <section id="proj3" class="card">
+      <h2>JFrog Xray Automation</h2>
+      <p><strong>Overview:</strong> Automated installation and configuration of Artifactory and Xray, created watches and policies, and integrated scans into CI pipelines.</p>
+      <h3>Tech</h3>
+      <ul><li>JFrog Artifactory</li><li>JFrog Xray</li><li>Bash / Helm</li></ul>
+      <h3>Highlights</h3>
+      <ul>
+        <li>Policy enforcement blocking vulnerable artifacts</li>
+        <li>Automated Xray index and watch creation</li>
+        <li>Reports & alerting integration</li>
+      </ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
